@@ -142,7 +142,7 @@
     }
 
     // --- 5. Scroll Fade In & Fade Out Observer ---
-    const revealTargets = document.querySelectorAll('.hero-card, .content-card, .edu-item, .resume-box, .footer');
+    const revealTargets = document.querySelectorAll('.hero-card, .content-card, .edu-item, .work-item, .resume-box, .footer');
     
     revealTargets.forEach((el) => {
       el.classList.add('scroll-reveal');
@@ -150,8 +150,8 @@
 
     if ('IntersectionObserver' in window) {
       const observerOptions = {
-        threshold: 0.12,
-        rootMargin: '0px 0px -40px 0px'
+        threshold: 0,
+        rootMargin: '120px 0px 120px 0px'
       };
 
       const revealObserver = new IntersectionObserver((entries) => {
